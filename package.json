@@ -1,0 +1,18 @@
+{
+  "name": "do-db-trust-action",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "ncc build ./src/index.js",
+    "test": "echo \"Testing is doubting\"",
+    "start": "node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@actions/core": "^1.4.0",
+    "@vercel/ncc": "^0.38.1"
+  }
+}
